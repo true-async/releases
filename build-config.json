@@ -22,7 +22,7 @@
     },
     "phpredis": {
       "repo": "true-async/phpredis",
-      "branch": "v0.8.1"
+      "branch": "v0.8.3"
     },
     "clickhouse": {
       "repo": "true-async/php-clickhouse",
