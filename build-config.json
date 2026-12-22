@@ -3,17 +3,17 @@
   "php_is_latest": true,
   "php_src": {
     "repo": "true-async/php-src",
-    "branch": "php-8.6.1-trueasync-1.1.4"
+    "branch": "true-async-stable"
   },
   "extensions": {
     "async": {
       "repo": "true-async/php-async",
-      "branch": "v1.0.5",
+      "branch": "main",
       "path": "ext/async"
     },
     "server": {
       "repo": "true-async/server",
-      "branch": "v1.1.0"
+      "branch": "main"
     },
     "xdebug": {
       "repo": "true-async/xdebug",
