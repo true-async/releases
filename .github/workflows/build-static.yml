@@ -24,7 +24,7 @@ permissions:
 env:
   # static-php-cli fork carrying the ext-async + php-src-fork config.
   SPC_REPO: true-async/static-php-cli
-  SPC_REF: bug/cli-checks-php-8.6.2
+  SPC_REF: true-async
   # Extensions compiled into the static binary, close to build-config.json's
   # common set. intl is included; the fork patches PHP's snprintf macros so
   # ext-intl's C++ TUs compile under the zig libc++ toolchain.
