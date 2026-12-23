@@ -3,17 +3,17 @@
   "php_is_latest": true,
   "php_src": {
     "repo": "true-async/php-src",
-    "branch": "php-8.6.1-trueasync-1.2.0"
+    "branch": "php-8.6.2-trueasync-1.2.1"
   },
   "extensions": {
     "async": {
       "repo": "true-async/php-async",
-      "branch": "v1.1.0",
+      "branch": "v1.1.1",
       "path": "ext/async"
     },
     "server": {
       "repo": "true-async/server",
-      "branch": "v1.1.1"
+      "branch": "v1.1.2"
     },
     "xdebug": {
       "repo": "true-async/xdebug",
@@ -22,7 +22,7 @@
     },
     "phpredis": {
       "repo": "true-async/phpredis",
-      "branch": "v0.8.4"
+      "branch": "v0.8.5"
     },
     "clickhouse": {
       "repo": "true-async/php-clickhouse",
