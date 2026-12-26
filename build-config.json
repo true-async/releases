@@ -38,7 +38,7 @@
     "openssl": "3.5.0",
     "nghttp2": "1.59.0",
     "nghttp3": "1.15.0",
-    "ngtcp2": "1.22.1",
+    "ngtcp2": "1.27.0",
     "curl": "8.12.1"
   },
   "configure": {

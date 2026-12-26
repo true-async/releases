@@ -72,9 +72,9 @@ RUN wget -q https://github.com/ngtcp2/nghttp3/releases/download/v1.15.0/nghttp3-
     && make -j"$(nproc)" && make install && ldconfig \
     && cd / && rm -rf nghttp3*
 
-# ngtcp2 1.22.1 — QUIC transport for HTTP/3
-RUN wget -q https://github.com/ngtcp2/ngtcp2/releases/download/v1.22.1/ngtcp2-1.22.1.tar.gz \
-    && tar -xf ngtcp2-1.22.1.tar.gz && cd ngtcp2-1.22.1 \
+# ngtcp2 1.27.0 — QUIC transport for HTTP/3
+RUN wget -q https://github.com/ngtcp2/ngtcp2/releases/download/v1.27.0/ngtcp2-1.27.0.tar.gz \
+    && tar -xf ngtcp2-1.27.0.tar.gz && cd ngtcp2-1.27.0 \
     && PKG_CONFIG_PATH=/usr/local/lib/pkgconfig \
        ./configure --prefix=/usr/local --with-openssl --enable-lib-only \
     && PKG_CONFIG_PATH=/usr/local/lib/pkgconfig make -j"$(nproc)" && make install && ldconfig \
