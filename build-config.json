@@ -3,17 +3,17 @@
   "php_is_latest": true,
   "php_src": {
     "repo": "true-async/php-src",
-    "branch": "true-async-stable"
+    "branch": "php-8.6.2-trueasync-1.2.5"
   },
   "extensions": {
     "async": {
       "repo": "true-async/php-async",
-      "branch": "feature/focused-knuth-a3aorp",
+      "branch": "v1.1.5",
       "path": "ext/async"
     },
     "server": {
       "repo": "true-async/server",
-      "branch": "feature/focused-knuth-a3aorp"
+      "branch": "v1.1.5"
     },
     "xdebug": {
       "repo": "true-async/xdebug",
